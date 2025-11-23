@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 
+/* --- RESET Y GLOBALES --- */
 * {
   margin: 0;
   padding: 0;
@@ -14,32 +15,29 @@ body {
   background-color: #E8A5A6;
 }
 
+/* --- HEADER --- */
 .main-header {
   background-color: #FDF3E4;
-  padding: 0;
-  padding-right: 50px;
+  padding: 0 50px 0 0;
+  height: 120px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 120px;
 }
 
-.logo-container {
+.logo-container,
+.logo-container a,
+.logo {
   height: 100%;
-  display: flex;
-  align-items: center;
+  display: block;
 }
 
 .logo-container a {
-  height: 100%;
-  display: block;
   cursor: pointer;
 }
 
 .logo {
-  height: 100%;
   width: auto;
-  display: block;
 }
 
 .header-title {
@@ -51,7 +49,7 @@ body {
 .header-title h1 {
   font-size: 1.3rem;
   font-weight: 400;
-  color: #000000;
+  color: #000;
 }
 
 .auth-buttons {
@@ -62,23 +60,13 @@ body {
 
 .btn-login {
   text-decoration: none;
-  color: #000000;
+  color: #000;
   font-weight: 500;
   font-size: 1rem;
   cursor: pointer;
 }
 
-.btn-register {
-  text-decoration: none;
-  background-color: #000000;
-  color: #FFFFFF;
-  padding: 12px 25px;
-  border-radius: 8px;
-  font-weight: 500;
-  font-size: 1rem;
-  cursor: pointer;
-}
-
+/* --- PERFIL DE USUARIO --- */
 .user-profile-section {
   display: flex;
   flex-direction: column;
@@ -94,26 +82,29 @@ body {
 
 .user-icon-large {
   font-size: 1.8rem;
-  color: #000000;
+  color: #000;
 }
 
 .user-name-text {
   font-weight: 500;
   font-size: 1rem;
-  color: #000000;
+  color: #000;
 }
 
 .logout-badge-static {
   background-color: #BD1515;
-  color: #FFFFFF;
+  color: #FFF;
   padding: 4px 12px;
   border-radius: 20px;
   font-size: 0.75rem;
   font-weight: 600;
-  cursor: default;
+  cursor: pointer;
   text-transform: uppercase;
+  text-decoration: none;
+  display: inline-block;
 }
 
+/* --- HOME (CARRUSEL) --- */
 .movie-showcase {
   background-color: #E8A5A6;
   flex-grow: 1;
@@ -145,7 +136,7 @@ body {
   border: none;
   font-size: 3rem;
   cursor: pointer;
-  color: #000000;
+  color: #000;
   position: absolute;
   z-index: 1;
   top: 50%;
@@ -160,23 +151,21 @@ body {
   right: 40px;
 }
 
+/* --- FOOTER --- */
 .main-footer {
-  background-color: #FFFFFF;
+  background-color: #FFF;
   padding: 15px 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.footer-left {
-  height: 50px;
-  display: flex;
-  align-items: center;
-}
-
+.footer-left,
 .footer-left img {
   height: 50px;
   display: block;
+  display: flex;
+  align-items: center;
 }
 
 .footer-links {
@@ -185,18 +174,15 @@ body {
   align-items: center;
 }
 
-.static-text {
+.static-text,
+.support-link {
   color: #121212;
   font-weight: 700;
   font-size: 0.9rem;
-  cursor: default;
 }
 
 .support-link {
   text-decoration: none;
-  color: #121212;
-  font-weight: 700;
-  font-size: 0.9rem;
   cursor: pointer;
 }
 
@@ -222,6 +208,7 @@ body {
   cursor: default;
 }
 
+/* --- LOGIN FORM (Estilos generales) --- */
 .register-body {
   background-color: #E8A5A6;
   flex-grow: 1;
@@ -243,7 +230,7 @@ body {
 .register-title {
   font-size: 2.5rem;
   font-weight: 400;
-  color: #000000;
+  color: #000;
   margin-bottom: 10px;
 }
 
@@ -261,28 +248,25 @@ body {
 
 .input-icon {
   font-size: 1.5rem;
-  color: #FFFFFF;
+  color: #FFF;
   width: 30px;
   text-align: center;
 }
 
-.input-group input {
+.input-group input,
+.form-group input {
   width: 100%;
   padding: 15px;
-  border: 2px solid #000000;
+  border: 2px solid #000;
   border-radius: 0;
   font-size: 1rem;
   outline: none;
-  background-color: #FFFFFF;
-}
-
-.input-group input::placeholder {
-  color: #888;
+  background-color: #FFF;
 }
 
 .btn-next {
-  background-color: #000000;
-  color: #FFFFFF;
+  background-color: #000;
+  color: #FFF;
   border: none;
   padding: 15px;
   font-size: 1rem;
@@ -297,47 +281,34 @@ body {
   background-color: #121212;
 }
 
-.register-footer {
-  font-size: 1rem;
-  color: #010A15;
-}
-
-.login-link {
-  color: #3b82f6;
-  text-decoration: none;
-  font-weight: 500;
-  margin-left: 5px;
-}
-
+/* --- PÁGINA DE SOPORTE --- */
 .support-body {
   background-color: #E8A5A6;
   flex-grow: 1;
   display: flex;
   justify-content: center;
-  align-items: center;
-  padding: 40px;
+  align-items: stretch;
+  padding: 0;
 }
 
 .support-container {
   background-color: #E8A5A6;
   width: 100%;
-  max-width: 1000px;
-  height: auto;
-  min-height: 550px;
+  max-width: none;
+  border-radius: 0;
+  box-shadow: none;
   display: flex;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+  flex-grow: 1;
 }
 
+/* Sidebar Azul */
 .contact-sidebar {
   background-color: #011B28;
-  width: 40%;
-  padding: 40px;
-  color: #FFFFFF;
+  width: 35%;
+  padding: 60px 60px 30px 60px;
+  color: #FFF;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   position: relative;
   overflow: hidden;
 }
@@ -353,59 +324,60 @@ body {
   border-radius: 50%;
 }
 
-.sidebar-content h2 {
+.sidebar-header-block h2 {
   font-size: 1.8rem;
   font-weight: 600;
   margin-bottom: 10px;
 }
 
-.subtitle {
-  font-size: 0.9rem;
+.sidebar-header-block .subtitle {
+  font-size: 1rem;
   color: #ccc;
-  margin-bottom: 40px;
+  margin: 0;
 }
 
 .contact-info-list {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 25px;
+  margin: auto 0;
+  flex-grow: 1;
 }
 
 .info-item {
   display: flex;
   align-items: center;
   gap: 15px;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .sidebar-social {
   display: flex;
+  justify-content: center;
   gap: 15px;
-  margin-top: 40px;
+  margin-top: 0;
+  z-index: 10;
 }
 
 .social-circle {
-  width: 35px;
-  height: 35px;
+  width: 40px;
+  height: 40px;
   background-color: #FBC02D;
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
   color: #000;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: transform 0.2s;
+  font-size: 1.1rem;
+  cursor: default;
 }
 
-.social-circle:hover {
-  transform: scale(1.1);
-}
-
+/* Formulario Rosa (Soporte) */
 .contact-form-section {
   background-color: #E8A5A6;
-  width: 60%;
-  padding: 40px;
+  width: 65%;
+  padding: 80px 100px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -414,12 +386,14 @@ body {
 .support-form {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 40px;
+  width: 100%;
+  max-width: 900px;
 }
 
 .form-row {
   display: flex;
-  gap: 40px;
+  gap: 50px;
 }
 
 .form-group {
@@ -429,19 +403,18 @@ body {
 }
 
 .form-group label {
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   font-weight: 600;
-  color: #555;
-  margin-bottom: 5px;
+  color: #000;
+  margin-bottom: 8px;
 }
 
 .form-group input {
   background: transparent;
   border: none;
   border-bottom: 1px solid #888;
-  padding: 8px 0;
+  padding: 10px 0;
   font-size: 1rem;
-  outline: none;
   color: #000;
 }
 
@@ -449,44 +422,57 @@ body {
   border-bottom: 1px solid #000;
 }
 
+.message-input::placeholder {
+  color: #999;
+}
+
+/* Radio Buttons */
 .radio-section {
-  margin-top: 10px;
+  margin-top: 20px;
 }
 
 .radio-title {
   font-weight: 700 !important;
   color: #000 !important;
-  margin-bottom: 15px !important;
+  margin-bottom: 20px !important;
   display: block;
 }
 
 .radio-options {
   display: flex;
-  gap: 20px;
+  gap: 30px;
   flex-wrap: wrap;
 }
 
 .radio-item {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+}
+
+.radio-item label {
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  cursor: pointer;
 }
 
 .radio-item input[type="radio"] {
   appearance: none;
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   border: 1px solid #000;
   border-radius: 50%;
   display: grid;
   place-content: center;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .radio-item input[type="radio"]::before {
   content: "";
-  width: 8px;
-  height: 8px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   transform: scale(0);
   transition: 120ms transform ease-in-out;
@@ -497,49 +483,58 @@ body {
   transform: scale(1);
 }
 
-.radio-item label {
-  font-weight: 400;
-  color: #000;
-  margin: 0;
-  cursor: pointer;
-}
-
-.message-input::placeholder {
-  color: #999;
-}
-
+/* Botón Enviar */
 .form-actions {
   display: flex;
   justify-content: flex-end;
-  margin-top: 10px;
+  margin-top: 20px;
 }
 
 .btn-submit-msg {
   background-color: #011B28;
-  color: #fff;
+  color: #FFF;
   border: none;
-  padding: 12px 30px;
+  padding: 14px 35px;
   font-size: 1rem;
   font-weight: 600;
   border-radius: 4px;
-  cursor: pointer;
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  cursor: pointer;
 }
 
 .btn-submit-msg:hover {
   background-color: #000;
 }
 
+/* Responsive */
 @media (max-width: 1400px) {
-  .posters-container { gap: 60px; }
-  .poster-card img { width: 220px; height: 330px; }
-  .arrow-btn.left { left: 20px; }
-  .arrow-btn.right { right: 20px; }
+  .posters-container {
+    gap: 60px;
+  }
+  .poster-card img {
+    width: 220px;
+    height: 330px;
+  }
+  .arrow-btn.left {
+    left: 20px;
+  }
+  .arrow-btn.right {
+    right: 20px;
+  }
 }
 
 @media (max-width: 900px) {
-  .support-container { flex-direction: column; height: auto; }
-  .contact-sidebar { width: 100%; padding: 30px; }
-  .contact-form-section { width: 100%; padding: 30px; }
-  .form-row { flex-direction: column; gap: 20px; }
+  .support-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .contact-sidebar,
+  .contact-form-section {
+    width: 100%;
+    padding: 30px;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
 }
